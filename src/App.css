@@ -1,0 +1,198 @@
+/* -------- TIPOGRAFÍA MODERNA -------- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #fce7ff, #fdefff);
+  color: #3d3d3d;
+  padding-bottom: 60px;
+}
+
+/* -------- HEADER -------- */
+
+.header {
+  text-align: center;
+  padding: 40px 10px;
+  position: relative;
+}
+
+.header .profile {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid #ff9cf5;
+  box-shadow: 0 0 25px #ff9cf5aa;
+  object-fit: cover;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.header h1 {
+  font-size: 32px;
+  color: #b400a6;
+  margin-top: 15px;
+}
+
+.header p {
+  font-size: 16px;
+  margin-top: 5px;
+  color: #5c0055;
+}
+
+/* -------- TITULOS DE SECCIÓN -------- */
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #b400a6;
+  margin: 40px 0 15px;
+  border-left: 6px solid #ff8df2;
+  padding-left: 10px;
+  animation: fade 1s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* -------- CONTENIDO -------- */
+
+section {
+  padding: 0 20px;
+  line-height: 1.8;
+}
+
+/* -------- TARJETAS DE PROYECTOS -------- */
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #ffbdf4aa;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px #ff9cf5;
+}
+
+.card h3 {
+  color: #b400a6;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* -------- CONTACTO -------- */
+
+.contact p {
+  margin-bottom: 8px;
+}
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  border-radius: 50%;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.whatsapp-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: white;
+  font-size: 28px;
+  padding: 15px 17px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+  transition: 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.15);
+  background: #1ebe57;
+}/* ----------------------- */
+/* BOTÓN DE TEMA */
+/* ----------------------- */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  border-radius: 50%;
+  border: 2px solid #ff7ce0;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.3s;
+  z-index: 999;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* ----------------------- */
+/* MODO OSCURO */
+/* ----------------------- */
+
+body.dark {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.dark .header {
+  background: linear-gradient(135deg, #2b003a, #000000);
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3 {
+  color: #ff9df2;
+}
+
+body.dark p {
+  color: #ddd;
+}
+
+body.dark section {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid #ffb0ff;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+body.dark .project-card {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-left: 4px solid #ff70d1;
+  color: #f5f5f5;
+  box-shadow: 0 0 15px rgba(255, 118, 230, 0.3);
+}
+
+body.dark .whatsapp-btn {
+  background-color: #00d16c;
+}
+

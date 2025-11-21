@@ -1,0 +1,129 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #faf6fb;
+  color: #4a4a4a;
+}
+
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #c254b8;
+  font-weight: 700;
+}
+
+/* ====== HEADER ====== */
+header {
+  background: #ffffff;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  border-bottom: 4px solid #f3c7f7;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  color: #b33ea6;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ====== SECCIONES ====== */
+h2 {
+  font-size: 1.8rem;
+  border-left: 6px solid #b33ea6;
+  padding-left: 14px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ====== TARJETAS ====== */
+.project {
+  background: white;
+  padding: 18px 22px;
+  margin: 15px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  border-left: 5px solid #e89ae2;
+}
+
+.project h3 {
+  margin: 0;
+  color: #b33ea6;
+}
+
+/* ====== CONTACTO ====== */
+.contact-info {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  border-left: 5px solid #f3c7f7;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ---------- MODO OSCURO ---------- */
+body.dark {
+  background: #1a1a1a;
+  color: #f5f5f5;
+}
+
+/* Ajuste para contenedores en modo oscuro */
+body.dark .card {
+  background: #2b2b2b;
+  color: #e0e0e0;
+  border-color: #6a1b9a;
+}
+
+/* ---------- BOTÓN DE TEMA ---------- */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  border-radius: 50%;
+  border: 3px solid #ff7ce0;
+  width: 55px;
+  height: 55px;
+
+  display: flex;            /* 🔥 Centrar contenido */
+  justify-content: center;  /* 🔥 Horizontal */
+  align-items: center;      /* 🔥 Vertical */
+
+  font-size: 26px;          /* Emoji más grande */
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 999;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+
+body.dark .theme-toggle {
+  background: #333;
+  color: white;
+  border-color: #e48bff;
+}
